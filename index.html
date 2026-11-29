@@ -66,21 +66,28 @@ h2::before{content:"";display:inline-block;width:10px;height:1.2em;background:va
 .story p{max-width:44em;font-size:1.1rem}
 .docs .btns{margin-top:6px}
 footer{background:var(--k);border-top:1px solid #2a2a2a;padding:28px 0;text-align:center;color:var(--m);font-size:.9rem}
+blockquote.logline{margin:22px 0 0;max-width:36em;padding:14px 18px;border-left:5px solid var(--m);background:rgba(253,202,225,.08);border-radius:0 14px 14px 0;font-size:1rem;text-align:left}
+blockquote.logline b{display:block;letter-spacing:.3em;font-size:.72rem;color:var(--m);margin-bottom:4px}
+.lists{margin:0;padding-left:1.1em}.lists li{margin:.35em 0}
+.badge{display:inline-block;font-size:2.6rem;font-weight:bold;color:var(--d);background:var(--p);border-radius:14px;padding:4px 18px;margin-bottom:10px}
+.g2{grid-template-columns:repeat(2,1fr)}
 kbd{background:var(--p);color:var(--d);border-radius:6px;padding:1px 8px;font-weight:bold}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.btns{justify-content:center}.g3,.g4{grid-template-columns:1fr 1fr}.g5{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.g2{grid-template-columns:1fr}}
 @media(max-width:520px){.g3,.g4,.g5{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#luna{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>🐾 Luna cruza Ecuador</b><a href="#jugar">Cómo jugar</a><a href="#regiones">Regiones</a><a href="#skins">Skins</a><a href="#historia">Historia</a><a href="#docs">Documentos</a></div></nav>
+<nav><div class="wrap"><b>🐾 Luna cruza Ecuador</b><a href="#jugar">Cómo jugar</a><a href="#regiones">Regiones</a><a href="#skins">Skins</a><a href="#aprender">Aprender jugando</a><a href="#legal">Clasificación</a><a href="#honor">Muro de honor</a><a href="#docs">Documentos</a></div></nav>
 
 <header class="hero"><div class="wrap">
 <div>
 <p class="eyebrow">Arcade 2D · hecho con Phaser 3</p>
 <h1>Luna <span>cruza Ecuador</span></h1>
 <p class="lead">Una perrita blanca, cuatro regiones y mucho tráfico. Salta de casilla en casilla, esquiva buses, taxis y baches, y no dejes que la pantalla te alcance.</p>
-<div class="btns"><a class="btn main" href="https://2026b-sof-jueg-gr1.github.io/lema-usina-melany-sofia-jueg-gr1/mi-primer-juego/">▶ Jugar ahora</a><a class="btn alt" href="https://github.com/2026B-sof-jueg-gr1/lema-usina-melany-sofia-jueg-gr1">Ver el código</a></div>
+<blockquote class="logline"><b>LOGLINE</b>Una perrita blanca debe cruzar Ecuador, de la Av. Simón Bolívar a las playas de Galápagos, esquivando un tráfico cada vez más rápido antes de que el camino la alcance, para reencontrarse con su familia.</blockquote>
+<div class="btns"><a class="btn main" href="https://2026b-sof-jueg-gr1.github.io/lema-usina-melany-sofia-jueg-gr1/mi-primer-juego/">▶ Jugar ahora</a><a class="btn alt" href="https://melanysofial.itch.io/luna-cruza-ecuador">Ver en itch.io</a><a class="btn alt" href="https://github.com/2026B-sof-jueg-gr1/lema-usina-melany-sofia-jueg-gr1">Ver el código</a></div>
 </div>
 <div class="moon" aria-hidden="true"><div id="luna"><svg viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Luna"><rect x="3" y="0" width="10" height="1" fill="#111111"/><rect x="3" y="1" width="1" height="1" fill="#111111"/><rect x="4" y="1" width="8" height="1" fill="#ffffff"/><rect x="12" y="1" width="1" height="1" fill="#111111"/><rect x="1" y="2" width="3" height="1" fill="#111111"/><rect x="4" y="2" width="8" height="1" fill="#ffffff"/><rect x="12" y="2" width="3" height="1" fill="#111111"/><rect x="0" y="3" width="1" height="1" fill="#111111"/><rect x="1" y="3" width="2" height="1" fill="#ffffff"/><rect x="3" y="3" width="1" height="1" fill="#111111"/><rect x="4" y="3" width="8" height="1" fill="#ffffff"/><rect x="12" y="3" width="1" height="1" fill="#111111"/><rect x="13" y="3" width="2" height="1" fill="#ffffff"/><rect x="15" y="3" width="1" height="1" fill="#111111"/><rect x="0" y="4" width="1" height="1" fill="#111111"/><rect x="1" y="4" width="2" height="1" fill="#ffffff"/><rect x="3" y="4" width="1" height="1" fill="#111111"/><rect x="4" y="4" width="1" height="1" fill="#ffffff"/><rect x="5" y="4" width="1" height="1" fill="#111111"/><rect x="6" y="4" width="4" height="1" fill="#ffffff"/><rect x="10" y="4" width="1" height="1" fill="#111111"/><rect x="11" y="4" width="1" height="1" fill="#ffffff"/><rect x="12" y="4" width="1" height="1" fill="#111111"/><rect x="13" y="4" width="2" height="1" fill="#ffffff"/><rect x="15" y="4" width="1" height="1" fill="#111111"/><rect x="0" y="5" width="1" height="1" fill="#111111"/><rect x="1" y="5" width="2" height="1" fill="#ffffff"/><rect x="3" y="5" width="1" height="1" fill="#111111"/><rect x="4" y="5" width="1" height="1" fill="#ffffff"/><rect x="5" y="5" width="1" height="1" fill="#111111"/><rect x="6" y="5" width="4" height="1" fill="#ffffff"/><rect x="10" y="5" width="1" height="1" fill="#111111"/><rect x="11" y="5" width="1" height="1" fill="#ffffff"/><rect x="12" y="5" width="1" height="1" fill="#111111"/><rect x="13" y="5" width="2" height="1" fill="#ffffff"/><rect x="15" y="5" width="1" height="1" fill="#111111"/><rect x="0" y="6" width="1" height="1" fill="#111111"/><rect x="1" y="6" width="2" height="1" fill="#d0d4d4"/><rect x="3" y="6" width="1" height="1" fill="#111111"/><rect x="4" y="6" width="1" height="1" fill="#f5c9b0"/><rect x="5" y="6" width="1" height="1" fill="#ffffff"/><rect x="6" y="6" width="4" height="1" fill="#111111"/><rect x="10" y="6" width="1" height="1" fill="#ffffff"/><rect x="11" y="6" width="1" height="1" fill="#f5c9b0"/><rect x="12" y="6" width="1" height="1" fill="#111111"/><rect x="13" y="6" width="2" height="1" fill="#d0d4d4"/><rect x="15" y="6" width="1" height="1" fill="#111111"/><rect x="0" y="7" width="1" height="1" fill="#111111"/><rect x="1" y="7" width="2" height="1" fill="#d0d4d4"/><rect x="3" y="7" width="1" height="1" fill="#111111"/><rect x="4" y="7" width="3" height="1" fill="#ffffff"/><rect x="7" y="7" width="2" height="1" fill="#111111"/><rect x="9" y="7" width="3" height="1" fill="#ffffff"/><rect x="12" y="7" width="1" height="1" fill="#111111"/><rect x="13" y="7" width="2" height="1" fill="#d0d4d4"/><rect x="15" y="7" width="1" height="1" fill="#111111"/><rect x="1" y="8" width="3" height="1" fill="#111111"/><rect x="4" y="8" width="3" height="1" fill="#ffffff"/><rect x="7" y="8" width="2" height="1" fill="#f0707f"/><rect x="9" y="8" width="3" height="1" fill="#ffffff"/><rect x="12" y="8" width="3" height="1" fill="#111111"/><rect x="3" y="9" width="10" height="1" fill="#111111"/><rect x="2" y="10" width="2" height="1" fill="#111111"/><rect x="4" y="10" width="8" height="1" fill="#d0d4d4"/><rect x="12" y="10" width="2" height="1" fill="#111111"/><rect x="3" y="11" width="1" height="1" fill="#111111"/><rect x="4" y="11" width="8" height="1" fill="#ffffff"/><rect x="12" y="11" width="1" height="1" fill="#111111"/><rect x="3" y="12" width="1" height="1" fill="#111111"/><rect x="4" y="12" width="8" height="1" fill="#ffffff"/><rect x="12" y="12" width="1" height="1" fill="#111111"/><rect x="3" y="13" width="1" height="1" fill="#111111"/><rect x="4" y="13" width="3" height="1" fill="#ffffff"/><rect x="7" y="13" width="2" height="1" fill="#111111"/><rect x="9" y="13" width="3" height="1" fill="#ffffff"/><rect x="12" y="13" width="1" height="1" fill="#111111"/><rect x="3" y="14" width="1" height="1" fill="#111111"/><rect x="4" y="14" width="3" height="1" fill="#ffffff"/><rect x="7" y="14" width="2" height="1" fill="#111111"/><rect x="9" y="14" width="3" height="1" fill="#ffffff"/><rect x="12" y="14" width="1" height="1" fill="#111111"/><rect x="3" y="15" width="10" height="1" fill="#111111"/></svg></div></div>
 </div></header>
@@ -116,9 +123,35 @@ kbd{background:var(--p);color:var(--d);border-radius:6px;padding:1px 8px;font-we
 <p>Pasará por la Av. Simón Bolívar, por la Costa y por la Amazonía hasta llegar a la playa, donde la esperan.</p>
 </div></section>
 
+<section id="aprender"><div class="wrap">
+<h2>Aprender jugando</h2><p class="intro">Aquí la mecánica es la lección: nadie te explica cómo cruzar, lo aprendes porque si no, Luna se pierde.</p>
+<div class="grid g3">
+<div class="card"><div class="ic">👀</div><h3>Observar antes de cruzar</h3><p>Para avanzar hay que leer el tráfico, esperar el hueco y decidir. Es el mismo hábito que nos protege al cruzar una calle de verdad.</p></div>
+<div class="card"><div class="ic">🗺️</div><h3>Conocer Ecuador</h3><p>Cada región cambia de paisaje, vehículos y animales: Sierra, Costa, Amazonía y Galápagos se reconocen jugando.</p></div>
+<div class="card"><div class="ic">🚧</div><h3>Riesgos reales</h3><p>Baches que frenan, obras que cierran calles y vehículos de distinto tamaño y velocidad: la calle ecuatoriana, en pixeles.</p></div>
+</div></div></section>
+
+<section id="legal" class="story"><div class="wrap">
+<h2>Clasificación y reglas del mundo real</h2><p class="intro">Todo juego tiene su letra pequeña. Esta es la de Luna.</p>
+<div class="grid g2">
+<div class="card"><span class="badge">E</span><h3>Apto para cualquier humano con pulso</h3><p>Y para cualquier perrito con hambre de huesitos. Contiene violencia mínima: si un taxi la atropella, Luna se aplasta como una galleta pixelada, sin sangre ni dramas.</p></div>
+<div class="card"><h3>Qué contiene y qué no</h3><ul class="lists"><li>✅ Tráfico, baches, obras y huesitos</li><li>✅ Guarda tus huesitos y skins en tu navegador</li><li>🚫 Sin sangre ni lenguaje fuerte</li><li>🚫 Sin compras ni publicidad</li><li>🚫 No recoge datos personales</li></ul></div>
+</div></div></section>
+
+<section id="honor"><div class="wrap">
+<h2>Muro de honor</h2><p class="intro">Créditos a quienes hicieron posible a Luna.</p>
+<div class="grid g2">
+<div class="card"><h3>🎨 Arte</h3><p>Luna, los vehículos, los animales y los escenarios están dibujados por código (pixel art) para este proyecto; no se usaron imágenes de terceros dentro del juego. Referencia de estilo para Luna: una ilustración pixel art de un perrito (pngtree), redibujada desde cero.</p></div>
+<div class="card"><h3>🎵 Audio</h3><p>La música y los efectos se generan por código con la Web Audio API: no hay muestras de sonido externas.</p></div>
+<div class="card"><h3>⚙️ Motor</h3><p><a href="https://phaser.io">Phaser 3</a>, de Phaser Studio, con licencia MIT.</p></div>
+<div class="card"><h3>💡 Inspiración</h3><p>El género de cruzar tráfico nace con <i>Frogger</i> (Konami) y se renueva con <i>Crossy Road</i> (Hipster Whale). Solo tomamos la idea, ningún recurso.</p></div>
+<div class="card"><h3>🤖 Ayuda de IA</h3><p>El código, los textos y la documentación se desarrollaron con ayuda de Claude (Anthropic) y fueron revisados y probados por la autora.</p></div>
+<div class="card"><h3>👩‍💻 Autoría</h3><p>Diseño, programación y dirección del proyecto: Melany Lema.</p></div>
+</div></div></section>
+
 <section id="docs" class="docs"><div class="wrap">
 <h2>Documentos del proyecto</h2><p class="intro">Todo el diseño y el código están abiertos.</p>
-<div class="btns"><a class="btn main" href="GDD_Luna_cruza_Ecuador.pdf">📄 Descargar el GDD (PDF)</a><a class="btn alt" href="https://github.com/2026B-sof-jueg-gr1/lema-usina-melany-sofia-jueg-gr1">💻 Repositorio en GitHub</a><a class="btn alt" href="https://2026b-sof-jueg-gr1.github.io/lema-usina-melany-sofia-jueg-gr1/mi-primer-juego/">🎮 Abrir el juego</a></div>
+<div class="btns"><a class="btn main" href="GDD_Luna_cruza_Ecuador.pdf">📄 Descargar el GDD (PDF)</a><a class="btn alt" href="https://melanysofial.itch.io/luna-cruza-ecuador">🕹️ Página en itch.io</a><a class="btn alt" href="https://github.com/2026B-sof-jueg-gr1/lema-usina-melany-sofia-jueg-gr1">💻 Repositorio en GitHub</a><a class="btn alt" href="https://2026b-sof-jueg-gr1.github.io/lema-usina-melany-sofia-jueg-gr1/mi-primer-juego/">🎮 Abrir el juego</a></div>
 </div></section>
 
 <footer><div class="wrap">🐾 Luna cruza Ecuador · Proyecto individual de Melany Lema · 2026</div></footer>
